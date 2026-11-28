@@ -1,4 +1,4 @@
-package demo.orangehrm.admin;
+package demo.orangehrm.pages.admin;
 
 import demo.orangehrm.pages.admin.AdminPage;
 import demo.orangehrm.pages.dashboard.DashboardPage;

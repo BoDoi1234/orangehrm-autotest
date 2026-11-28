@@ -1,4 +1,4 @@
-package demo.orangehrm.leave;
+package demo.orangehrm.pages.leave;
 
 import demo.orangehrm.pages.component.Toast;
 import demo.orangehrm.pages.dashboard.DashboardPage;

@@ -1,4 +1,4 @@
-package demo.orangehrm.authentication;
+package demo.orangehrm.pages.authentication;
 
 import demo.orangehrm.pages.dashboard.DashboardPage;
 import demo.orangehrm.pages.authentication.LoginPage;
