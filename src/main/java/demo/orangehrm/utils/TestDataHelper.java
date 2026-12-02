@@ -12,12 +12,12 @@ import java.util.Properties;
 public class TestDataHelper {
     private final static Logger logger = LogManager.getLogger(TestDataHelper.class);
     private final static Properties dataProperties = new Properties();
-    private static JsonNode dataJson;
     private final static String dataLocation = "src/test/resources/data/";
     private final static String environmentDataLocation = String.format("%s%s", dataLocation, "environment/properties/");
     private final static String environmentDataJsonLocation = String.format("%s%s", dataLocation, "environment/json/");
     private final static String languageDataLocation = String.format("%s%s", dataLocation, "language/properties/");
     private final static String languageDataJsonLocation = String.format("%s%s", dataLocation, "language/json/");
+    private static JsonNode dataJson;
 
     public static String getTestDataOf(String dataKeyPath) {
         if (dataJson == null) {
@@ -77,12 +77,12 @@ public class TestDataHelper {
     private void loadEnvironmentTestDataProperties() {
         String commonFilePath = environmentDataLocation + "common.properties";
 
-        String testedEnv = System.getProperty("testedEnv", "production");
-        String filePath = switch (testedEnv) {
+
+        String filePath = switch (BasePage.testedEnv) {
             case "dev" -> environmentDataLocation + "dev.properties";
             case "staging" -> environmentDataLocation + "staging.properties";
             case "production" -> environmentDataLocation + "production.properties";
-            default -> throw new RuntimeException(String.format("Unsupported test environment: %s", testedEnv));
+            default -> throw new RuntimeException(String.format("Unsupported test environment: %s", BasePage.testedEnv));
         };
 
         Properties commonProperties = new FileUtil().readPropertiesFile(commonFilePath);

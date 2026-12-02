@@ -1,7 +1,6 @@
 package demo.orangehrm.pages.authentication;
 
 import demo.orangehrm.pages.dashboard.DashboardPage;
-import demo.orangehrm.pages.authentication.LoginPage;
 import demo.orangehrm.utils.DriverUtils;
 import demo.orangehrm.utils.TestDataHelper;
 import org.openqa.selenium.WebDriver;
@@ -93,7 +92,7 @@ public class TestLogin {
 
         // Verify Dashboard Widgets
         List<String> actualWidgetNameList = dashboardPage.getAllWidgetName();
-        List<String> expectedWidgetNameList = List.of(TestDataHelper.getTestDataOf("widget_name_list").split(", "));
+        List<String> expectedWidgetNameList = List.of(TestDataHelper.getTestDataOf("pages.dashboard.admin.widget_name_list").split(", "));
         Assert.assertTrue(actualWidgetNameList.containsAll(expectedWidgetNameList));
 
         // Logout account

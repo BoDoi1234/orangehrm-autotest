@@ -15,13 +15,15 @@ import java.util.Objects;
 import java.util.Set;
 
 public class BasePage extends Abstraction {
+    public static final String testedEnv = System.getProperty("testedEnv", "production");
+    public static final String testedLanguage = System.getProperty("language", "english");
+    public static final boolean headlessMode = Boolean.parseBoolean(System.getProperty("headless", "false"));
     private final Logger logger = LogManager.getLogger(BasePage.class);
     protected final WebDriver driver;
     protected final JavascriptExecutor js;
     protected final WebDriverWait wait;
     protected final Actions actions;
     private final int explicitWaitDuration = 10;
-    public static final String testedLanguage = System.getProperty("language", "english");
     private final By youtubeSpinner = By.xpath("//tp-yt-paper-spinner[@id=\"spinner\"][@active]");
 
     public BasePage(WebDriver driver) {

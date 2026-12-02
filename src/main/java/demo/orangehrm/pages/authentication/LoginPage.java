@@ -52,11 +52,10 @@ public class LoginPage extends BasePage {
         return new DashboardPage(driver);
     }
 
-    public LoginPage loginWithInvalidCredentials(String username, String password) {
+    public void loginWithInvalidCredentials(String username, String password) {
         performLogin(username, password);
         waitForElementVisibility(loginErrorContent);
         logger.info("Login failed -> Stay on Login Page\n");
-        return this;
     }
 
     public boolean checkLoginButtonIsEnabled() {
