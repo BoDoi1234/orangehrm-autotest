@@ -19,7 +19,15 @@
     }
   },
 
-  "admin_dashboard": {
-    "widget_name_list": "Time at Work, My Actions, Quick Launch, Buzz Latest Posts, Employees on Leave Today, Employee Distribution by Sub Unit, Employee Distribution by Location"
+  "pages": {
+    "dashboard": {
+      "admin": {
+        "widget_name_list": "Time at Work, My Actions, Quick Launch, Buzz Latest Posts, Employees on Leave Today, Employee Distribution by Sub Unit, Employee Distribution by Location"
+      },
+
+      "ess": {
+        "main_menu": "Leave, Time, My Info, Performance, Dashboard, Directory, Claim, Buzz"
+      }
+    }
   }
 }
